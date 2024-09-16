@@ -4,9 +4,9 @@
   "private": true,
   "scripts": {
     "initiate": "mvn clean install",
-    "dev": "mvn spring-boot:run",
+    "dev": "node init && mvn spring-boot:run",
     "test": "mvn test",
-    "build": "mvn package -DskipTests",
-    "start": "java -jar target/*.jar"
+    "build": "node init && mvn package -DskipTests",
+    "start": "node init && java -jar target/*.jar"
   }
 }
